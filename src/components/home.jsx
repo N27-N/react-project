@@ -318,7 +318,7 @@ Lorem Ipsum the industry's standard dummy text.</p>
                     </div>
                     <div style={{display:'flex',flexDirection:'column',gap:'10px'}}>
                         
-                        <img src="https://html.laralink.com/nischinto/nischinto/assets/img/project3.jpg" />
+                        
                         <img src="https://html.laralink.com/nischinto/nischinto/assets/img/project6.jpg" />
                     </div>
                 </div>
